@@ -89,6 +89,12 @@ Auto-generated from *Attention Is All You Need* → [full source & PDF](examples
   </tr>
 </table>
 
+### Third-Party Comparison / 第三方实测
+
+[Stringers’ side-by-side review (in Chinese)](https://stringers.io/skills/reports/beamer-academic/) compares ResNet and DDPM presentations generated with and without Beamer Academic, using the same model and prompt within each pair. The report shows side-by-side slide previews and links to the four PDFs.
+
+[Stringers 第三方实测](https://stringers.io/skills/reports/beamer-academic/)用 ResNet 和 DDPM 各做了一组对照：每组用同一模型、同一提示词，分别生成使用和不使用 Beamer Academic 的幻灯片。报告展示并排截图，并列出四份 PDF 的链接。
+
 <br>
 
 ## 🎯 Features / 特性
